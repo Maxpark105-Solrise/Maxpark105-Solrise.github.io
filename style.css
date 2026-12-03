@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Nunito:wght@800&display=swap');
+:root { --coral:#FF6B4A; --sun:#FFB23F; --lagoon:#3FB8A8; --dusk:#7B6FE8; --cream:#FFF8F0; --charcoal:#2A2A2E; --muted:#6B6B73; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--cream); color:var(--charcoal); font:17px/1.6 'DM Sans', system-ui, sans-serif; }
+header { background:linear-gradient(120deg,var(--coral),var(--sun)); color:#fff; padding:40px 20px 32px; }
+header .wrap, main { max-width:760px; margin:0 auto; }
+header a { color:#fff; text-decoration:none; font:800 22px 'Nunito', sans-serif; }
+h1 { font:800 34px/1.2 'Nunito', sans-serif; margin:12px 0 4px; }
+header p { margin:0; opacity:.9; }
+main { padding:28px 20px 60px; }
+h2 { font:800 22px/1.3 'Nunito', sans-serif; margin:36px 0 8px; }
+h3 { font-size:17px; margin:20px 0 4px; }
+a { color:var(--coral); }
+table { width:100%; border-collapse:collapse; font-size:15px; margin:12px 0; background:#fff; border-radius:12px; overflow:hidden; }
+th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid #f0e6da; }
+th { background:#fff1e8; }
+.card { background:#fff; border-radius:16px; padding:18px 20px; margin:16px 0; box-shadow:0 2px 10px rgba(0,0,0,.04); }
+.links a { display:block; padding:14px 0; font-weight:600; border-bottom:1px solid #f0e6da; text-decoration:none; }
+footer { text-align:center; color:var(--muted); font-size:14px; padding:20px; }
